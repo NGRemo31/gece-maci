@@ -29,7 +29,7 @@ io.on("connection", socket => {
   socket.on("room:join", data => {
     const code = String(data?.code || "");
     const wanted = data?.role;
-    if (!/^\\d{4}$/.test(code) || !["host","guest"].includes(wanted)) {
+    if (!/^\d{4}$/.test(code) || !["host","guest"].includes(wanted)) {
       socket.emit("room:error", {message:"Oda kodu veya rol geçersiz."}); return;
     }
     let room = rooms.get(code);
