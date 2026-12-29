@@ -1,0 +1,11 @@
+KURULUM
+1) Bu klasörün içindekileri yeni bir GitHub deposuna yükle.
+2) Render: New > Blueprint > depoyu seç (render.yaml sunucuyu ve PostgreSQL'i kurar).
+3) Render'ın verdiği adresi public/config.js içine yaz.
+4) APK: public klasöründeki 4 dosyayı APK uygulamasına ekle.
+   Tarayıcı: Render adresini açman yeterli (config.js boş kalabilir).
+
+NOTLAR
+- Ücretsiz PostgreSQL 30 gün sonra kapanır; ücretli plana geçmezsen veriler silinir.
+- Ücretsiz sunucu boşta uyur, ilk bağlantı yaklaşık 1 dakika sürebilir.
+- ID, o cihazdaki hesaba bağlıdır. Uygulama verisi silinirse yeni ID alınır.
